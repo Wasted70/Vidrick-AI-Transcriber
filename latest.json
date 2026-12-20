@@ -1,10 +1,10 @@
 {
-  "version": "4.3.5",
-  "version_name": "4.3.5 AI Insights",
+  "version": "4.3.6",
+  "version_name": "4.3.6 Windows license agreement",
   "release_channel": "stable",
   "minimum_updater_version": "4.0.4",
   "mandatory": false,
-  "download_url": "https://github.com/Wasted70/Vidrick-AI-Transcriber/releases/download/v4.3.5/Vidrick_AI_Transcriber_Setup_4.3.5.exe",
-  "sha256": "756084D671DA1C8903A47346D6EECA62E4000924E58DC64666098E017B605231",
-  "release_notes": "# Vidrick AI Transcriber 4.3.5 — AI Insights\n\n- Summaries pull distinct takeaways from across the transcript, including decisions made later in a recording.\n- Action Items finds stated commitments and requests, with owners and deadlines when the transcript identifies them.\n- Key Points has a dedicated section for useful details, including conversations with no action items.\n- Insights fills in after transcription and when you open a saved TXT transcript. Use **Generate from Editor** to refresh both panels after editing.\n- Use **View Insights** from the completion screen. Summary and Action Items & Key Points can also be saved as separate TXT reports.\n\nInsights runs locally on your Windows PC. Review the transcript and reports before sharing them or following up on actions.\n\nTo update in Vidrick, open **About & Updates** and select **Check for Updates**. If the updater is blocked on 4.3.1, close Vidrick and run the latest signed Windows installer once."
+  "download_url": "https://github.com/Wasted70/Vidrick-AI-Transcriber/releases/download/v4.3.6/Vidrick_AI_Transcriber_Setup_4.3.6.exe",
+  "sha256": "CF8FDEA04236FE188EB9EE9BB936FA3AB8C4EBD40C3CC05D9CE11E9DCE896143",
+  "release_notes": "# Vidrick AI Transcriber 4.3.6 - Windows license agreement\n\n- The Windows installer, the in-app License Agreement, and the website now show the same updated agreement.\n- Clarified offline access, corrected an incomplete sentence, and updated the support address to support@vidrickai.com.\n\nThis optional update does not change your plan, pricing, license checks, device limits, or transcription features.\n\nIn Vidrick, open About & Updates and select Check for Updates. If the updater is blocked on 4.3.1, close Vidrick and run the latest signed Windows installer once."
 }
